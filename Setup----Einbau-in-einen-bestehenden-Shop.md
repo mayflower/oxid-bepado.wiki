@@ -37,16 +37,3 @@ require_once __DIR__."/bepado/vendor/autoload.php";
 
 Nachdem vorherigen Schritte durch geführt wurden steht ihnen das Modul unter `Erweiterungen -> Module` zur Verfügung. Sie müssen es nur noch aktivieren. Mit der Aktivierung werden alle Änderungen an der Datenbank, die zum einem für das Bepado-SDK aber auch für die Integration des Moduls benötigt werden, vorgenommen. D.h. wenn Sie ihr Modul erfolgreich aktiviert haben sollten Sie Ihre Views anpassen. Dazu klicken Sie einfach unter `Service -> Tools` auf den Button `VIEWS jetzt updaten`. Damit ist das Modul einsatzbereit. 
 
-# Konfiguration 
-
-## Daten zum Bepado Netzwerk
-
-tba.
-
-## Kategorien zuweisen
-
-tba.
-
-## Bezahlmethoden zuweisen
-
-tba.
