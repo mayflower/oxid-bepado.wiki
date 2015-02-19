@@ -1,10 +1,10 @@
 ## Daten zum Bepado Netzwerk
 
-Die meisten Einstellungen zum Bepado-Plugin können Sie unter `Erweiterungen -> Module -> Modul wählen -> Einstellungen -> Bepado apiEndpointUrl` vornehmen. In dem Formular können Sie die URL für die API Ihres Shops konfigurieren, den API-KEY eintragen, das Modul aktivieren oder deaktivieren und eine Auswahl treffen welche Oxid-Preisgruppe Sie den Händler als Händlerpreis anbieten würden.
+Die meisten Einstellungen zum Bepado-Plugin können Sie unter `Erweiterungen -> Module -> Modul wählen -> Einstellungen -> Bepado apiEndpointUrl` vornehmen. In dem Formular können Sie die URL für die API Ihres Shops konfigurieren, den API-KEY eintragen, das Modul aktivieren oder deaktivieren und eine Auswahl treffen welche Oxid-Preisgruppe Sie den Händler als Händlerpreis anbieten würden. Dazu aber im folgenden mehr.
 
 ## Die URL für ihren Shop
 
-Um den Oxid eShop mit dem Bepado Netzwerk verbinden zu können benötigen einen API-KEY vom Bepado Socialnetwork. Melden Sie sich dazu bei Bepado an. Das Formular dazu finden sie unter: [Registrierung](https://sn.bepado.de/register/). Hierfür benötigen Sie die eine URL Ihres Shop. Unter dieser wird die Anwendung von Bepado kontaktiert. D.h. der komplete Austausch von Daten findet über diese statt. Sie finden Diese URL in den Modul-Einstellungen unter `Erweiterungen -> Module -> Modul wählen -> Einstellungen -> Bepado apiEndpointUrl`. Passen Sie hier zuerst die Domains ihres Shops an und speichern es ab. Die URL sollte ungefähr so aussehen:
+Um den Oxid eShop mit dem Bepado Netzwerk verbinden zu können benötigen einen API-KEY vom Bepado Socialnetwork. Melden Sie sich dazu bei Bepado an. Das Formular dazu finden sie unter: [Registrierung](https://sn.bepado.de/register/). Hierfür benötigen Sie die eine URL Ihres Shop. Unter dieser wird die Anwendung von Bepado kontaktiert. D.h. der komplete Austausch von Daten findet über diese statt. Sie finden Diese URL in den Modul-Einstellungen in dem Feld `Bepado apiEndpointUrl`. Passen Sie hier zuerst die Domains ihres Shops an und speichern es ab. Die URL sollte ungefähr so aussehen:
 
 ```
 http://www.ihre-domain.dev/index.php?cl=mfbepado
@@ -25,7 +25,8 @@ Unter den Einstellungen ihres Moduls finden Sie auch eine Checkbox zum de-/aktiv
 
 ## Kategorien zuweisen
 
-tba.
+Bepado verwendet Bepado die [Kategorisierung von Google](https://support.google.com/merchants/answer/160081?hl=de). Das heißt Kategorien haben ein `Label` und einen `Pfad` für die eindeutige Zuordnung. Wenn Sie Produkte mit Kategorien für einen Händler bereit stellen oder Produkt-Kategorien eines Lieferanten in dem Context Ihres Shops verwenden müssen Sie hier Einstellungen vornehmen.
+Dazu weisen Sie Ihren Kategorien einfach eine Google-Kategorie zu. Die Einstellungen hierzu können Sie in der Kategorie-Verwaltung `Artikel verwalten -> Kategorien` vornehmen. Dazu wählen Sie sich einfach die gewünschte Kategorie aus Ihrer Liste aus. Im Reiter `Stamm` finden Sie eine Auswahl mit dem Label `Bepado-Kategorie` in der Sie die gewünschte Google-Kategorie finden sollten. Mit dem klicken auf den Button `speicher` ist ihre Zuweisung wirksam. Dies gilt sowohl für den Export an einen Händler als auch für den Import von einem Lieferanten.
 
 ## Bezahlmethoden zuweisen
 
