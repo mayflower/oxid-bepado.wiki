@@ -1,5 +1,7 @@
 ## Daten zum Bepado Netzwerk
 
+Die meisten Einstellungen zum Bepado-Plugin können Sie unter `Erweiterungen -> Module -> Modul wählen -> Einstellungen -> Bepado apiEndpointUrl` vornehmen. In dem Formular können Sie die URL für die API Ihres Shops konfigurieren, den API-KEY eintragen, das Modul aktivieren oder deaktivieren und eine Auswahl treffen welche Oxid-Preisgruppe Sie den Händler als Händlerpreis anbieten würden.
+
 ## Die URL für ihren Shop
 
 Um den Oxid eShop mit dem Bepado Netzwerk verbinden zu können benötigen einen API-KEY vom Bepado Socialnetwork. Melden Sie sich dazu bei Bepado an. Das Formular dazu finden sie unter: [Registrierung](https://sn.bepado.de/register/). Hierfür benötigen Sie die eine URL Ihres Shop. Unter dieser wird die Anwendung von Bepado kontaktiert. D.h. der komplete Austausch von Daten findet über diese statt. Sie finden Diese URL in den Modul-Einstellungen unter `Erweiterungen -> Module -> Modul wählen -> Einstellungen -> Bepado apiEndpointUrl`. Passen Sie hier zuerst die Domains ihres Shops an und speichern es ab. Die URL sollte ungefähr so aussehen:
