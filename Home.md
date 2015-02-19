@@ -5,7 +5,8 @@ Bepado verbindet die unterschiedlichsten E-Commerce-Plattformen. Ob Mangento ode
 
 ### Entwickler-Dokumentation
 
-Als Entwickler finden Sie hier (TODO: Link) sowohl Informationen zur Installation als auch Hinweise um das Module anzupassen. Für Fragen oder Probleme scheuen Sie sich nicht einen Issue zu erstellen. Für Support beim Einrichten oder in anderen Oxid-Fragen stehen wir Ihnen unter [Kontakt](kontakt@mayflower.de) zur Verfügung.  
+Als Entwickler finden Sie [hier](https://github.com/Mayflower/oxid-bepado/wiki/Setup----Einbau-in-einen-bestehenden-Shop) sowohl Informationen zur Installation als auch Hinweise um das Module anzupassen. Die nötigen Konfiguration finden Sie [hier](https://github.com/Mayflower/oxid-bepado/wiki/Konfiguration).
+Für Fragen oder Probleme scheuen Sie sich nicht einen Issue zu erstellen. Für Support beim Einrichten oder in anderen Oxid-Fragen stehen wir Ihnen unter [Kontakt](kontakt@mayflower.de) zur Verfügung.  
 
 ### Benutzer-Dokumentation
 
