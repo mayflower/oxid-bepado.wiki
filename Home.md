@@ -18,6 +18,6 @@ Unter dem folgenden Link verbirgt sich eine Dokumentation für die Nutzer Ihres 
 > 97074 Würzburg  
 > Fon: +49 931 35965 1177  
 > E-Mail: kontakt@mayflower.de  
-> Web: [Website](www.mayflower.de)
+> Web: [mayflower.de](https://mayflower.de)
 
 ### Lizenz
