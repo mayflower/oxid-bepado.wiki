@@ -25,9 +25,16 @@ Unter den Einstellungen ihres Moduls finden Sie auch eine Checkbox zum de-/aktiv
 
 ## Kategorien zuweisen
 
-Bepado verwendet Bepado die [Kategorisierung von Google](https://support.google.com/merchants/answer/160081?hl=de). Das heißt Kategorien haben ein `Label` und einen `Pfad` für die eindeutige Zuordnung. Wenn Sie Produkte mit Kategorien für einen Händler bereit stellen oder Produkt-Kategorien eines Lieferanten in dem Context Ihres Shops verwenden müssen Sie hier Einstellungen vornehmen.
+Bepado verwendet Bepado die [Kategorisierung von Google](https://support.google.com/merchants/answer/160081?hl=de). Das heißt Kategorien haben ein `Label` und einen `Pfad` für die eindeutige Zuordnung. Wenn Sie Produkte mit Kategorien für einen Händler bereit stellen oder Produkt-Kategorien eines Lieferanten in dem Context Ihres Shops verwenden wollen, müssen Sie hier Einstellungen vornehmen.
 Dazu weisen Sie Ihren Kategorien einfach eine Google-Kategorie zu. Die Einstellungen hierzu können Sie in der Kategorie-Verwaltung `Artikel verwalten -> Kategorien` vornehmen. Dazu wählen Sie sich einfach die gewünschte Kategorie aus Ihrer Liste aus. Im Reiter `Stamm` finden Sie eine Auswahl mit dem Label `Bepado-Kategorie` in der Sie die gewünschte Google-Kategorie finden sollten. Mit dem klicken auf den Button `speicher` ist ihre Zuweisung wirksam. Dies gilt sowohl für den Export an einen Händler als auch für den Import von einem Lieferanten.
 
 ## Bezahlmethoden zuweisen
 
-tba.
+Für die Kommunikation der Bezahlmethode bei der Bestellung im Shop eines Lieferanten (Sie fungieren als Händler) stellt Bepado eine begrenzte Menge an Bezahl-Methoden bereit:
+- Advanced
+- Rechnung
+- Kreditkarte
+- Sepa-Lastschriftverfahren
+- Provider
+- Sonstiges
+Da Sie über die Einstellung ihrer Bezahl-Methoden verschiedenste Preis-Regel eingerichtet haben werden Sie diese auch nicht wollen. Hinzu kommt, dass Sie über Bepado so oder so feste Preise über die Handelsabkommen definieren. Das heißt Sie gleichen einfach Ihre Methoden mit denen von Bepado ab. Kurz gesagt Sie machen hier eine einfache Zuordnung. Die Einstellungen finden Sie in den Einstellungen der Bezahl-Methoden `Shopeinstellungen -> Zahlungsarten`. Wähle Sie die gewünschte aus und weisen Sie dieser unter `Bepado Zahlungsart` eine von Bepado zu. 
