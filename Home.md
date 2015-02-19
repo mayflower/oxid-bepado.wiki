@@ -17,7 +17,7 @@ Mayflower GmbH
 Gneisenaustr. 10/11
 97074 Würzburg
 Fon: +49 931 35965 1177
-Email: kontakt@mayflower.de
+E-Mail: kontakt@mayflower.de
 Web: [Website](www.mayflower.de)
 
 ### Lizenz
