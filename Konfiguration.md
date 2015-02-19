@@ -1,5 +1,3 @@
-# Konfiguration 
-
 ## Daten zum Bepado Netzwerk
 
 ## Die URL für ihren Shop
@@ -21,7 +19,7 @@ Mit der Anmeldung beim Bepado Socialnetwork erhalten Sie einen API-KEY den sie w
 Unter den Einstellungen ihres Moduls finden Sie auch eine Checkbox zum de-/aktivieren des sog. `Sandbox-Modus`. Ist dieser Aktiv (Hacken gesetzt) ist der Shop "nur" mit einer Sandbox vom Bepado Socialnewtwork verbunden. D.h. Sie können hier mit anderen Shops Tests durch führen, die ohne Konsequenzen sind. Keine Bestellungen werden wirklich ausgeführt. Gerne können Sie unsere beiden Test-Shops benutzen um deren Artikel zu in Ihren Shop test weise zu übernehmen. Oder sie schlagen uns einen Handel vor das wir Produkte bei Ihnen abonnieren und auch bestellen. Die Shops sollten Sie in der Sandbox des Bepado Socialnetworks unter folgenden Namen finden:
 
 - Händler Shop (importiert Ihre Artikel): Mayflower GmbH - Der Localshop
-- Lieferant (hier können Sie Artikel importieren: Mayflower GmbH - Der Remoteshop
+- Lieferant (hier können Sie Artikel importieren): Mayflower GmbH - Der Remoteshop
 
 ## Kategorien zuweisen
 
