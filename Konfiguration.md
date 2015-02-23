@@ -37,4 +37,5 @@ Für die Kommunikation der Bezahlmethode bei der Bestellung im Shop eines Liefer
 - Sepa-Lastschriftverfahren
 - Provider
 - Sonstiges
-Da Sie über die Einstellung ihrer Bezahl-Methoden verschiedenste Preis-Regel eingerichtet haben werden Sie diese auch nicht wollen. Hinzu kommt, dass Sie über Bepado feste Preise über die Handelsabkommen definieren. Das heißt Sie müssen Ihre Methoden mit denen von Bapado abgleichen, also eine Zuordnung machen. Die Einstellungen hierzu finden Sie in den Einstellungen der Bezahl-Methoden `Shopeinstellungen -> Zahlungsarten`. Wähle Sie die gewünschte aus und weisen Sie dieser unter `Bepado Zahlungsart` eine von Bepado zu. 
+Da Sie über die Einstellung ihrer Bezahlmethoden eventuell verschiedenste Preisregeln eingerichtet haben, werden Sie die zusätzlichen Methoden von Bepado nicht auch noch wollen. Hinzu kommt, dass Sie über Bepado feste Preise über die Handelsabkommen definieren. 
+Anstatt also für Bepado Bezahlmethoden zu definieren und für Ihre eigenen Produkte eigene Methoden, können sie die Bepado-Methoden einen einfach auf Ihre eigenen mappen, also eine Zuweisung einrichten. Die Einstellungen hierzu finden Sie in den Einstellungen der Bezahlmethoden `Shopeinstellungen -> Zahlungsarten`. Wähle Sie die gewünschte aus und weisen Sie dieser unter `Bepado Zahlungsart` eine von Bepado zu. 
