@@ -6,10 +6,10 @@ Um das Modul zu installieren, empfiehlt es sich, das Repository in den Ordner `/
 Dazu wechseln Sie einfach in der Konsole Ihrer Wahl in den Ordner `/modules` und führen folgenden Befehl aus:
 
 ``` 
-$ git clone https://github.com/Mayflower/oxid-bepado.git bepado
+$ git -b 1.0 clone https://github.com/Mayflower/oxid-bepado.git bepado
 ``` 
 
-Dies legt den Ordner `/bepado` an und kopiert das komplette Repository hinein. Der Source-Code steht somit zur Verfügung.
+Dies legt den Ordner `/bepado` an und kopiert das komplette Repository (in der aktuell stabilen Version) hinein. Der Source-Code steht somit zur Verfügung.
 
 ## Installation per Download
 
