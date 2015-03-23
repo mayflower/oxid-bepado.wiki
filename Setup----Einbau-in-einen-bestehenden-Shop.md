@@ -23,7 +23,7 @@ Hierbei ist zu beachten, dass der Ordner `/bepado` zuvor angelegt werden muss un
 
 # Externe Libraries einbinden
 
-Da das Modul das [Bepado-SDK](https://github.com/shopware/bepado-sdk) für die Anbindung an das Bepado Netzwerk verwendet, muss diese Library zusätzlich eingebunden werden. Dazu haben wir die Abhängigkeit in einer `composer.json` hinterlegt, d.h. diese kann kann über ein einfaches `composer update` eingebunden werden. Wem das Dependency-Management mit composer noch fremd ist, sei die [offizielle Dokumentation](https://getcomposer.org/doc/) empfohlen. Im Grunde wird im Modul-Ordner ein neuer Ordner `/vendor` generiert, der sowohl den Source-Code der Library beinhaltet, als auch eine sehr nützliche Datei fürs Autoloading. Dazu aber mehr im folgenden Absatz.
+Da das Modul das [Bepado-SDK](https://github.com/shopware/bepado-sdk) für die Anbindung an das Bepado Netzwerk verwendet, muss diese Library zusätzlich eingebunden werden. Dazu haben wir die Abhängigkeit in einer `composer.json` hinterlegt, d.h. diese kann kann über ein einfaches `composer install` eingebunden werden. Wem das Dependency-Management mit composer noch fremd ist, sei die [offizielle Dokumentation](https://getcomposer.org/doc/) empfohlen. Im Grunde wird im Modul-Ordner ein neuer Ordner `/vendor` generiert, der sowohl den Source-Code der Library beinhaltet, als auch eine sehr nützliche Datei fürs Autoloading. Dazu aber mehr im folgenden Absatz.
 
 # Autoloading
 
